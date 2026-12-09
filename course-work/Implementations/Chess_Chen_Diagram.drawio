@@ -1,0 +1,417 @@
+<mxfile host="app.diagrams.net" agent="ChatGPT">
+  <diagram id="chesshub-chen" name="ChessHub Chen ER">
+    <mxGraphModel dx="2262" dy="1237" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2400" pageHeight="1600" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="E_User" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=15;" value="User" vertex="1">
+          <mxGeometry height="55" width="150" x="880" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="E_Game" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=15;" value="Game" vertex="1">
+          <mxGeometry height="55" width="150" x="420" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="E_Move" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=15;" value="Move" vertex="1">
+          <mxGeometry height="55" width="150" x="245" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="E_Tournament" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=15;" value="Tournament" vertex="1">
+          <mxGeometry height="55" width="150" x="1500" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="E_TournamentParticipant" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontStyle=1;fontSize=14;" value="TournamentParticipant" vertex="1">
+          <mxGeometry height="55" width="190" x="1900" y="642" as="geometry" />
+        </mxCell>
+        <mxCell id="E_Rating" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=15;" value="Rating" vertex="1">
+          <mxGeometry height="55" width="150" x="210" y="805" as="geometry" />
+        </mxCell>
+        <mxCell id="E_Puzzle" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=15;" value="Puzzle" vertex="1">
+          <mxGeometry height="55" width="150" x="1430" y="815" as="geometry" />
+        </mxCell>
+        <mxCell id="E_PuzzleAttempt" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontStyle=1;fontSize=14;" value="PuzzleAttempt" vertex="1">
+          <mxGeometry height="55" width="150" x="1880" y="1015" as="geometry" />
+        </mxCell>
+        <mxCell id="E_Friendship" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontStyle=1;fontSize=14;" value="Friendship" vertex="1">
+          <mxGeometry height="55" width="150" x="1190" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="A_User_0" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="&lt;u&gt;UserID&lt;/u&gt;" vertex="1">
+          <mxGeometry height="42" width="110" x="820" y="586" as="geometry" />
+        </mxCell>
+        <mxCell id="EA_A_User_0" edge="1" parent="1" source="E_User" style="edgeStyle=none;html=1;endArrow=none;startArrow=none;strokeColor=#82b366;" target="A_User_0" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="A_User_1" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="Username" vertex="1">
+          <mxGeometry height="42" width="110" x="990" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="EA_A_User_1" edge="1" parent="1" source="E_User" style="edgeStyle=none;html=1;endArrow=none;startArrow=none;strokeColor=#82b366;" target="A_User_1" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="A_User_2" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="Email" vertex="1">
+          <mxGeometry height="42" width="110" x="1040" y="690" as="geometry" />
+        </mxCell>
+        <mxCell id="EA_A_User_2" edge="1" parent="1" source="E_User" style="edgeStyle=none;html=1;endArrow=none;startArrow=none;strokeColor=#82b366;" target="A_User_2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="A_User_3" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="Password" vertex="1">
+          <mxGeometry height="42" width="110" x="1110" y="608" as="geometry" />
+        </mxCell>
+        <mxCell id="EA_A_User_3" edge="1" parent="1" source="E_User" style="edgeStyle=none;html=1;endArrow=none;startArrow=none;strokeColor=#82b366;" target="A_User_3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="A_User_4" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="RegistrationDate" vertex="1">
+          <mxGeometry height="42" width="135" x="965" y="732" as="geometry" />
+        </mxCell>
+        <mxCell id="EA_A_User_4" edge="1" parent="1" source="E_User" style="edgeStyle=none;html=1;endArrow=none;startArrow=none;strokeColor=#82b366;" target="A_User_4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="A_User_5" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="Country" vertex="1">
+          <mxGeometry height="42" width="110" x="830" y="723" as="geometry" />
+        </mxCell>
+        <mxCell id="EA_A_User_5" edge="1" parent="1" source="E_User" style="edgeStyle=none;html=1;endArrow=none;startArrow=none;strokeColor=#82b366;" target="A_User_5" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="A_Game_0" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="&lt;u&gt;GameID&lt;/u&gt;" vertex="1">
+          <mxGeometry height="42" width="110" x="400" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="EA_A_Game_0" edge="1" parent="1" source="E_Game" style="edgeStyle=none;html=1;endArrow=none;startArrow=none;strokeColor=#82b366;" target="A_Game_0" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="A_Game_1" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="StartDate" vertex="1">
+          <mxGeometry height="42" width="110" x="520" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="EA_A_Game_1" edge="1" parent="1" source="E_Game" style="edgeStyle=none;html=1;endArrow=none;startArrow=none;strokeColor=#82b366;" target="A_Game_1" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="A_Game_2" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="EndDate" vertex="1">
+          <mxGeometry height="42" width="110" x="640" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="EA_A_Game_2" edge="1" parent="1" source="E_Game" style="edgeStyle=none;html=1;endArrow=none;startArrow=none;strokeColor=#82b366;" target="A_Game_2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="A_Game_3" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="TimeControl" vertex="1">
+          <mxGeometry height="42" width="110" x="550" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="EA_A_Game_3" edge="1" parent="1" source="E_Game" style="edgeStyle=none;html=1;endArrow=none;startArrow=none;strokeColor=#82b366;" target="A_Game_3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="A_Game_4" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="Result" vertex="1">
+          <mxGeometry height="42" width="110" x="430" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="EA_A_Game_4" edge="1" parent="1" source="E_Game" style="edgeStyle=none;html=1;endArrow=none;startArrow=none;strokeColor=#82b366;" target="A_Game_4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="A_Game_5" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="Status" vertex="1">
+          <mxGeometry height="42" width="110" x="310" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="EA_A_Game_5" edge="1" parent="1" source="E_Game" style="edgeStyle=none;html=1;endArrow=none;startArrow=none;strokeColor=#82b366;" target="A_Game_5" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="A_Move_0" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="&lt;u&gt;MoveID&lt;/u&gt;" vertex="1">
+          <mxGeometry height="42" width="110" x="40" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="EA_A_Move_0" edge="1" parent="1" source="E_Move" style="edgeStyle=none;html=1;endArrow=none;startArrow=none;strokeColor=#82b366;" target="A_Move_0" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="A_Move_1" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="MoveNumber" vertex="1">
+          <mxGeometry height="42" width="110" x="40" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="EA_A_Move_1" edge="1" parent="1" source="E_Move" style="edgeStyle=none;html=1;endArrow=none;startArrow=none;strokeColor=#82b366;" target="A_Move_1" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="A_Move_2" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="MoveNotation" vertex="1">
+          <mxGeometry height="42" width="110" x="40" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="EA_A_Move_2" edge="1" parent="1" source="E_Move" style="edgeStyle=none;html=1;endArrow=none;startArrow=none;strokeColor=#82b366;" target="A_Move_2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="A_Move_3" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="MoveTime" vertex="1">
+          <mxGeometry height="42" width="110" x="40" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="EA_A_Move_3" edge="1" parent="1" source="E_Move" style="edgeStyle=none;html=1;endArrow=none;startArrow=none;strokeColor=#82b366;" target="A_Move_3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="A_Tournament_0" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="&lt;u&gt;TournamentID&lt;/u&gt;" vertex="1">
+          <mxGeometry height="42" width="110" x="1390" y="235" as="geometry" />
+        </mxCell>
+        <mxCell id="EA_A_Tournament_0" edge="1" parent="1" source="E_Tournament" style="edgeStyle=none;html=1;endArrow=none;startArrow=none;strokeColor=#82b366;" target="A_Tournament_0" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="A_Tournament_1" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="Name" vertex="1">
+          <mxGeometry height="42" width="110" x="1520" y="235" as="geometry" />
+        </mxCell>
+        <mxCell id="EA_A_Tournament_1" edge="1" parent="1" source="E_Tournament" style="edgeStyle=none;html=1;endArrow=none;startArrow=none;strokeColor=#82b366;" target="A_Tournament_1" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="A_Tournament_2" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="StartDate" vertex="1">
+          <mxGeometry height="42" width="110" x="1640" y="233" as="geometry" />
+        </mxCell>
+        <mxCell id="EA_A_Tournament_2" edge="1" parent="1" source="E_Tournament" style="edgeStyle=none;html=1;endArrow=none;startArrow=none;strokeColor=#82b366;" target="A_Tournament_2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="A_Tournament_3" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="EndDate" vertex="1">
+          <mxGeometry height="42" width="110" x="1600" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="EA_A_Tournament_3" edge="1" parent="1" source="E_Tournament" style="edgeStyle=none;html=1;endArrow=none;startArrow=none;strokeColor=#82b366;" target="A_Tournament_3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="A_Tournament_4" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="EntryRequirements" vertex="1">
+          <mxGeometry height="42" width="135" x="1450" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="EA_A_Tournament_4" edge="1" parent="1" source="E_Tournament" style="edgeStyle=none;html=1;endArrow=none;startArrow=none;strokeColor=#82b366;" target="A_Tournament_4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="A_TournamentParticipant_0" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="&lt;u&gt;ParticipantID&lt;/u&gt;" vertex="1">
+          <mxGeometry height="42" width="135" x="1850" y="586" as="geometry" />
+        </mxCell>
+        <mxCell id="EA_A_TournamentParticipant_0" edge="1" parent="1" source="E_TournamentParticipant" style="edgeStyle=none;html=1;endArrow=none;startArrow=none;strokeColor=#82b366;" target="A_TournamentParticipant_0" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="A_TournamentParticipant_1" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="RegistrationDate" vertex="1">
+          <mxGeometry height="42" width="135" x="1990" y="586" as="geometry" />
+        </mxCell>
+        <mxCell id="EA_A_TournamentParticipant_1" edge="1" parent="1" source="E_TournamentParticipant" style="edgeStyle=none;html=1;endArrow=none;startArrow=none;strokeColor=#82b366;" target="A_TournamentParticipant_1" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="A_TournamentParticipant_2" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="FinalPosition" vertex="1">
+          <mxGeometry height="42" width="135" x="1990" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="EA_A_TournamentParticipant_2" edge="1" parent="1" source="E_TournamentParticipant" style="edgeStyle=none;html=1;endArrow=none;startArrow=none;strokeColor=#82b366;" target="A_TournamentParticipant_2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="A_TournamentParticipant_3" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="Score" vertex="1">
+          <mxGeometry height="42" width="110" x="1862.5" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="EA_A_TournamentParticipant_3" edge="1" parent="1" source="E_TournamentParticipant" style="edgeStyle=none;html=1;endArrow=none;startArrow=none;strokeColor=#82b366;" target="A_TournamentParticipant_3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="A_Rating_0" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="&lt;u&gt;RatingID&lt;/u&gt;" vertex="1">
+          <mxGeometry height="42" width="110" x="40" y="739" as="geometry" />
+        </mxCell>
+        <mxCell id="EA_A_Rating_0" edge="1" parent="1" source="E_Rating" style="edgeStyle=none;html=1;endArrow=none;startArrow=none;strokeColor=#82b366;" target="A_Rating_0" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="A_Rating_1" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="RatingValue" vertex="1">
+          <mxGeometry height="42" width="110" x="40" y="787" as="geometry" />
+        </mxCell>
+        <mxCell id="EA_A_Rating_1" edge="1" parent="1" source="E_Rating" style="edgeStyle=none;html=1;endArrow=none;startArrow=none;strokeColor=#82b366;" target="A_Rating_1" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="A_Rating_2" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="RatingDate" vertex="1">
+          <mxGeometry height="42" width="110" x="40" y="835" as="geometry" />
+        </mxCell>
+        <mxCell id="EA_A_Rating_2" edge="1" parent="1" source="E_Rating" style="edgeStyle=none;html=1;endArrow=none;startArrow=none;strokeColor=#82b366;" target="A_Rating_2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="A_Rating_3" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="RatingType" vertex="1">
+          <mxGeometry height="42" width="110" x="40" y="884" as="geometry" />
+        </mxCell>
+        <mxCell id="EA_A_Rating_3" edge="1" parent="1" source="E_Rating" style="edgeStyle=none;html=1;endArrow=none;startArrow=none;strokeColor=#82b366;" target="A_Rating_3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="A_Puzzle_0" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="&lt;u&gt;PuzzleID&lt;/u&gt;" vertex="1">
+          <mxGeometry height="42" width="110" x="1380" y="765" as="geometry" />
+        </mxCell>
+        <mxCell id="EA_A_Puzzle_0" edge="1" parent="1" source="E_Puzzle" style="edgeStyle=none;html=1;endArrow=none;startArrow=none;strokeColor=#82b366;" target="A_Puzzle_0" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="A_Puzzle_1" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="Difficulty" vertex="1">
+          <mxGeometry height="42" width="110" x="1370" y="885" as="geometry" />
+        </mxCell>
+        <mxCell id="EA_A_Puzzle_1" edge="1" parent="1" source="E_Puzzle" style="edgeStyle=none;html=1;endArrow=none;startArrow=none;strokeColor=#82b366;" target="A_Puzzle_1" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="A_Puzzle_2" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="Rating" vertex="1">
+          <mxGeometry height="42" width="110" x="1500" y="765" as="geometry" />
+        </mxCell>
+        <mxCell id="EA_A_Puzzle_2" edge="1" parent="1" source="E_Puzzle" style="edgeStyle=none;html=1;endArrow=none;startArrow=none;strokeColor=#82b366;" target="A_Puzzle_2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="A_Puzzle_3" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="CorrectSolution" vertex="1">
+          <mxGeometry height="42" width="135" x="1500" y="885" as="geometry" />
+        </mxCell>
+        <mxCell id="EA_A_Puzzle_3" edge="1" parent="1" source="E_Puzzle" style="edgeStyle=none;html=1;endArrow=none;startArrow=none;strokeColor=#82b366;" target="A_Puzzle_3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="A_PuzzleAttempt_0" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="&lt;u&gt;AttemptID&lt;/u&gt;" vertex="1">
+          <mxGeometry height="42" width="110" x="1820" y="957" as="geometry" />
+        </mxCell>
+        <mxCell id="EA_A_PuzzleAttempt_0" edge="1" parent="1" source="E_PuzzleAttempt" style="edgeStyle=none;html=1;endArrow=none;startArrow=none;strokeColor=#82b366;" target="A_PuzzleAttempt_0" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="A_PuzzleAttempt_1" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="AttemptDate" vertex="1">
+          <mxGeometry height="42" width="110" x="1950" y="957" as="geometry" />
+        </mxCell>
+        <mxCell id="EA_A_PuzzleAttempt_1" edge="1" parent="1" source="E_PuzzleAttempt" style="edgeStyle=none;html=1;endArrow=none;startArrow=none;strokeColor=#82b366;" target="A_PuzzleAttempt_1" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="A_PuzzleAttempt_2" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="IsCorrect" vertex="1">
+          <mxGeometry height="42" width="110" x="1965" y="1085" as="geometry" />
+        </mxCell>
+        <mxCell id="EA_A_PuzzleAttempt_2" edge="1" parent="1" source="E_PuzzleAttempt" style="edgeStyle=none;html=1;endArrow=none;startArrow=none;strokeColor=#82b366;" target="A_PuzzleAttempt_2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="A_PuzzleAttempt_3" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="TimeSpent" vertex="1">
+          <mxGeometry height="42" width="110" x="1842.5" y="1085" as="geometry" />
+        </mxCell>
+        <mxCell id="EA_A_PuzzleAttempt_3" edge="1" parent="1" source="E_PuzzleAttempt" style="edgeStyle=none;html=1;endArrow=none;startArrow=none;strokeColor=#82b366;" target="A_PuzzleAttempt_3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="A_Friendship_0" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="&lt;u&gt;FriendshipID&lt;/u&gt;" vertex="1">
+          <mxGeometry height="42" width="110" x="1100" y="38" as="geometry" />
+        </mxCell>
+        <mxCell id="EA_A_Friendship_0" edge="1" parent="1" source="E_Friendship" style="edgeStyle=none;html=1;endArrow=none;startArrow=none;strokeColor=#82b366;" target="A_Friendship_0" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="A_Friendship_1" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="RequestDate" vertex="1">
+          <mxGeometry height="42" width="110" x="1220" y="38" as="geometry" />
+        </mxCell>
+        <mxCell id="EA_A_Friendship_1" edge="1" parent="1" source="E_Friendship" style="edgeStyle=none;html=1;endArrow=none;startArrow=none;strokeColor=#82b366;" target="A_Friendship_1" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="A_Friendship_2" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="Status" vertex="1">
+          <mxGeometry height="42" width="110" x="1340" y="38" as="geometry" />
+        </mxCell>
+        <mxCell id="EA_A_Friendship_2" edge="1" parent="1" source="E_Friendship" style="edgeStyle=none;html=1;endArrow=none;startArrow=none;strokeColor=#82b366;" target="A_Friendship_2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="R_white" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1;fontSize=12;" value="Plays as White" vertex="1">
+          <mxGeometry height="65" width="140" x="790" y="288.5" as="geometry" />
+        </mxCell>
+        <mxCell id="ER_R_white_0" edge="1" parent="1" source="E_User" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;startArrow=none;strokeWidth=1.5;fontSize=13;fontStyle=1;labelBackgroundColor=#ffffff;" target="R_white" value="N">
+          <mxGeometry relative="1" x="-0.0385" as="geometry">
+            <Array as="points">
+              <mxPoint x="940" y="321" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ER_R_white_1" edge="1" parent="1" source="E_Game" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;startArrow=none;strokeWidth=1.5;fontSize=13;fontStyle=1;labelBackgroundColor=#ffffff;" target="R_white" value="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="700" y="320" />
+              <mxPoint x="700" y="320" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R_black" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1;fontSize=12;" value="Plays as Black" vertex="1">
+          <mxGeometry height="65" width="140" x="700" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="ER_R_black_0" edge="1" parent="1" source="E_User" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;startArrow=none;strokeWidth=1.5;fontSize=13;fontStyle=1;labelBackgroundColor=#ffffff;" target="R_black" value="N">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ER_R_black_1" edge="1" parent="1" source="E_Game" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;startArrow=none;strokeWidth=1.5;fontSize=13;fontStyle=1;labelBackgroundColor=#ffffff;" target="R_black" value="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="770" y="340" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R_contains" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1;fontSize=12;" value="Contains" vertex="1">
+          <mxGeometry height="65" width="140" x="250" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="ER_R_contains_0" edge="1" parent="1" source="E_Game" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;startArrow=none;strokeWidth=1.5;fontSize=13;fontStyle=1;labelBackgroundColor=#ffffff;" target="R_contains" value="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ER_R_contains_1" edge="1" parent="1" source="E_Move" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;startArrow=none;strokeWidth=1.5;fontSize=13;fontStyle=1;labelBackgroundColor=#ffffff;" target="R_contains" value="N">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="R_userpart" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1;fontSize=12;" value="Has Participation" vertex="1">
+          <mxGeometry height="65" width="140" x="1370" y="645" as="geometry" />
+        </mxCell>
+        <mxCell id="ER_R_userpart_0" edge="1" parent="1" source="E_User" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;startArrow=none;strokeWidth=1.5;fontSize=13;fontStyle=1;labelBackgroundColor=#ffffff;" target="R_userpart" value="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ER_R_userpart_1" edge="1" parent="1" source="E_TournamentParticipant" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;startArrow=none;strokeWidth=1.5;fontSize=13;fontStyle=1;labelBackgroundColor=#ffffff;" target="R_userpart" value="N">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1770" y="677.5" />
+              <mxPoint x="1770" y="677.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R_tourpart" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1;fontSize=12;" value="Includes" vertex="1">
+          <mxGeometry height="65" width="140" x="1720" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="ER_R_tourpart_0" edge="1" parent="1" source="E_Tournament" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;startArrow=none;strokeWidth=1.5;fontSize=13;fontStyle=1;labelBackgroundColor=#ffffff;" target="R_tourpart" value="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ER_R_tourpart_1" edge="1" parent="1" source="E_TournamentParticipant" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;startArrow=none;strokeWidth=1.5;fontSize=13;fontStyle=1;labelBackgroundColor=#ffffff;" target="R_tourpart" value="N">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1790" y="660" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R_hasrating" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1;fontSize=12;" value="Has Rating" vertex="1">
+          <mxGeometry height="65" width="140" x="660" y="800" as="geometry" />
+        </mxCell>
+        <mxCell id="ER_R_hasrating_0" edge="1" parent="1" source="E_User" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;startArrow=none;strokeWidth=1.5;fontSize=13;fontStyle=1;labelBackgroundColor=#ffffff;" target="R_hasrating" value="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="940" y="832.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ER_R_hasrating_1" edge="1" parent="1" source="E_Rating" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;startArrow=none;strokeWidth=1.5;fontSize=13;fontStyle=1;labelBackgroundColor=#ffffff;" target="R_hasrating" value="N">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="285" y="832.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R_makes" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1;fontSize=12;" value="Makes" vertex="1">
+          <mxGeometry height="65" width="140" x="1150" y="800" as="geometry" />
+        </mxCell>
+        <mxCell id="ER_R_makes_0" edge="1" parent="1" source="E_User" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;startArrow=none;strokeWidth=1.5;fontSize=13;fontStyle=1;labelBackgroundColor=#ffffff;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="R_makes" value="1">
+          <mxGeometry relative="1" x="0.0079" as="geometry">
+            <Array as="points">
+              <mxPoint x="960" y="832.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ER_R_makes_1" edge="1" parent="1" source="E_PuzzleAttempt" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;startArrow=none;strokeWidth=1.5;fontSize=13;fontStyle=1;labelBackgroundColor=#ffffff;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="R_makes" value="N">
+          <mxGeometry relative="1" x="-0.7333" as="geometry">
+            <mxPoint x="1870" y="1050" as="sourcePoint" />
+            <mxPoint x="1450" y="897" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R_attempts" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1;fontSize=12;" value="Has Attempts" vertex="1">
+          <mxGeometry height="65" width="140" x="1680" y="885" as="geometry" />
+        </mxCell>
+        <mxCell id="ER_R_attempts_0" edge="1" parent="1" source="E_Puzzle" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;startArrow=none;strokeWidth=1.5;fontSize=13;fontStyle=1;labelBackgroundColor=#ffffff;" target="R_attempts" value="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ER_R_attempts_1" edge="1" parent="1" source="E_PuzzleAttempt" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;startArrow=none;strokeWidth=1.5;fontSize=13;fontStyle=1;labelBackgroundColor=#ffffff;" target="R_attempts" value="N">
+          <mxGeometry relative="1" x="-0.1048" as="geometry">
+            <Array as="points">
+              <mxPoint x="1750" y="1030" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R_sends" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1;fontSize=12;" value="Sends" vertex="1">
+          <mxGeometry height="65" width="140" x="910" y="105" as="geometry" />
+        </mxCell>
+        <mxCell id="ER_R_sends_0" edge="1" parent="1" source="E_User" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;startArrow=none;strokeWidth=1.5;fontSize=13;fontStyle=1;labelBackgroundColor=#ffffff;" target="R_sends" value="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="980" y="560" />
+              <mxPoint x="980" y="560" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ER_R_sends_1" edge="1" parent="1" source="E_Friendship" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;startArrow=none;strokeWidth=1.5;fontSize=13;fontStyle=1;labelBackgroundColor=#ffffff;" target="R_sends" value="N">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="R_receives" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1;fontSize=12;" value="Receives" vertex="1">
+          <mxGeometry height="65" width="140" x="1195" y="277" as="geometry" />
+        </mxCell>
+        <mxCell id="ER_R_receives_0" edge="1" parent="1" source="E_User" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;startArrow=none;strokeWidth=1.5;fontSize=13;fontStyle=1;labelBackgroundColor=#ffffff;" target="R_receives" value="1">
+          <mxGeometry relative="1" x="-0.0325" as="geometry">
+            <Array as="points">
+              <mxPoint x="1265" y="660" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ER_R_receives_1" edge="1" parent="1" source="E_Friendship" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;startArrow=none;strokeWidth=1.5;fontSize=13;fontStyle=1;labelBackgroundColor=#ffffff;" target="R_receives" value="N">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

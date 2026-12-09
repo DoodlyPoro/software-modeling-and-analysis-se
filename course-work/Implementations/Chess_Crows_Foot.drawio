@@ -1,0 +1,257 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="chesshub-logical-cf" name="ChessHub Crow&#39;s Foot Logical">
+    <mxGraphModel dx="1934" dy="1237" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2400" pageHeight="1500" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="T_User" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;" value="User" vertex="1">
+          <mxGeometry height="178" width="210" x="920" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="U_1" parent="T_User" style="text;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontStyle=5;" value="PK  UserID" vertex="1">
+          <mxGeometry height="25" width="210" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="U_2" parent="T_User" style="text;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="      Username" vertex="1">
+          <mxGeometry height="25" width="210" y="53" as="geometry" />
+        </mxCell>
+        <mxCell id="U_3" parent="T_User" style="text;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="      Email" vertex="1">
+          <mxGeometry height="25" width="210" y="78" as="geometry" />
+        </mxCell>
+        <mxCell id="U_4" parent="T_User" style="text;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="      Password" vertex="1">
+          <mxGeometry height="25" width="210" y="103" as="geometry" />
+        </mxCell>
+        <mxCell id="U_5" parent="T_User" style="text;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="      RegistrationDate" vertex="1">
+          <mxGeometry height="25" width="210" y="128" as="geometry" />
+        </mxCell>
+        <mxCell id="U_6" parent="T_User" style="text;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="      Country" vertex="1">
+          <mxGeometry height="25" width="210" y="153" as="geometry" />
+        </mxCell>
+        <mxCell id="T_Game" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;" value="Game" vertex="1">
+          <mxGeometry height="228" width="220" x="440" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="G_1" parent="T_Game" style="text;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontStyle=5;" value="PK  GameID" vertex="1">
+          <mxGeometry height="25" width="220" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="G_2" parent="T_Game" style="text;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="FK  WhiteUserID" vertex="1">
+          <mxGeometry height="25" width="220" y="53" as="geometry" />
+        </mxCell>
+        <mxCell id="G_3" parent="T_Game" style="text;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="FK  BlackUserID" vertex="1">
+          <mxGeometry height="25" width="220" y="78" as="geometry" />
+        </mxCell>
+        <mxCell id="G_4" parent="T_Game" style="text;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="      StartDate" vertex="1">
+          <mxGeometry height="25" width="220" y="103" as="geometry" />
+        </mxCell>
+        <mxCell id="G_5" parent="T_Game" style="text;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="      EndDate" vertex="1">
+          <mxGeometry height="25" width="220" y="128" as="geometry" />
+        </mxCell>
+        <mxCell id="G_6" parent="T_Game" style="text;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="      TimeControl" vertex="1">
+          <mxGeometry height="25" width="220" y="153" as="geometry" />
+        </mxCell>
+        <mxCell id="G_7" parent="T_Game" style="text;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="      Result" vertex="1">
+          <mxGeometry height="25" width="220" y="178" as="geometry" />
+        </mxCell>
+        <mxCell id="G_8" parent="T_Game" style="text;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="      Status" vertex="1">
+          <mxGeometry height="25" width="220" y="203" as="geometry" />
+        </mxCell>
+        <mxCell id="T_Move" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;" value="Move" vertex="1">
+          <mxGeometry height="153" width="210" x="120" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="M_1" parent="T_Move" style="text;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontStyle=5;" value="PK  MoveID" vertex="1">
+          <mxGeometry height="25" width="210" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="M_2" parent="T_Move" style="text;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="FK  GameID" vertex="1">
+          <mxGeometry height="25" width="210" y="53" as="geometry" />
+        </mxCell>
+        <mxCell id="M_3" parent="T_Move" style="text;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="      MoveNumber" vertex="1">
+          <mxGeometry height="25" width="210" y="78" as="geometry" />
+        </mxCell>
+        <mxCell id="M_4" parent="T_Move" style="text;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="      MoveNotation" vertex="1">
+          <mxGeometry height="25" width="210" y="103" as="geometry" />
+        </mxCell>
+        <mxCell id="M_5" parent="T_Move" style="text;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="      MoveTime" vertex="1">
+          <mxGeometry height="25" width="210" y="128" as="geometry" />
+        </mxCell>
+        <mxCell id="T_Friendship" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;" value="Friendship" vertex="1">
+          <mxGeometry height="153" width="220" x="1220" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="F_1" parent="T_Friendship" style="text;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontStyle=5;" value="PK  FriendshipID" vertex="1">
+          <mxGeometry height="25" width="220" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="F_2" parent="T_Friendship" style="text;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="FK  SenderUserID" vertex="1">
+          <mxGeometry height="25" width="220" y="53" as="geometry" />
+        </mxCell>
+        <mxCell id="F_3" parent="T_Friendship" style="text;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="FK  ReceiverUserID" vertex="1">
+          <mxGeometry height="25" width="220" y="78" as="geometry" />
+        </mxCell>
+        <mxCell id="F_4" parent="T_Friendship" style="text;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="      RequestDate" vertex="1">
+          <mxGeometry height="25" width="220" y="103" as="geometry" />
+        </mxCell>
+        <mxCell id="F_5" parent="T_Friendship" style="text;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="      Status" vertex="1">
+          <mxGeometry height="25" width="220" y="128" as="geometry" />
+        </mxCell>
+        <mxCell id="T_Tournament" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;" value="Tournament" vertex="1">
+          <mxGeometry height="153" width="220" x="1375" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="TN_1" parent="T_Tournament" style="text;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontStyle=5;" value="PK  TournamentID" vertex="1">
+          <mxGeometry height="25" width="220" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="TN_2" parent="T_Tournament" style="text;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="      Name" vertex="1">
+          <mxGeometry height="25" width="220" y="53" as="geometry" />
+        </mxCell>
+        <mxCell id="TN_3" parent="T_Tournament" style="text;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="      StartDate" vertex="1">
+          <mxGeometry height="25" width="220" y="78" as="geometry" />
+        </mxCell>
+        <mxCell id="TN_4" parent="T_Tournament" style="text;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="      EndDate" vertex="1">
+          <mxGeometry height="25" width="220" y="103" as="geometry" />
+        </mxCell>
+        <mxCell id="TN_5" parent="T_Tournament" style="text;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="      EntryRequirements" vertex="1">
+          <mxGeometry height="25" width="220" y="128" as="geometry" />
+        </mxCell>
+        <mxCell id="T_TournamentParticipant" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;" value="TournamentParticipant" vertex="1">
+          <mxGeometry height="178" width="230" x="1370" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="TP_1" parent="T_TournamentParticipant" style="text;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontStyle=5;" value="PK  ParticipantID" vertex="1">
+          <mxGeometry height="25" width="230" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="TP_2" parent="T_TournamentParticipant" style="text;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="FK  UserID" vertex="1">
+          <mxGeometry height="25" width="230" y="53" as="geometry" />
+        </mxCell>
+        <mxCell id="TP_3" parent="T_TournamentParticipant" style="text;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="FK  TournamentID" vertex="1">
+          <mxGeometry height="25" width="230" y="78" as="geometry" />
+        </mxCell>
+        <mxCell id="TP_4" parent="T_TournamentParticipant" style="text;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="      RegistrationDate" vertex="1">
+          <mxGeometry height="25" width="230" y="103" as="geometry" />
+        </mxCell>
+        <mxCell id="TP_5" parent="T_TournamentParticipant" style="text;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="      FinalPosition" vertex="1">
+          <mxGeometry height="25" width="230" y="128" as="geometry" />
+        </mxCell>
+        <mxCell id="TP_6" parent="T_TournamentParticipant" style="text;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="      Score" vertex="1">
+          <mxGeometry height="25" width="230" y="153" as="geometry" />
+        </mxCell>
+        <mxCell id="T_Rating" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;" value="Rating" vertex="1">
+          <mxGeometry height="153" width="210" x="590" y="770" as="geometry" />
+        </mxCell>
+        <mxCell id="R_1" parent="T_Rating" style="text;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontStyle=5;" value="PK  RatingID" vertex="1">
+          <mxGeometry height="25" width="210" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="R_2" parent="T_Rating" style="text;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="FK  UserID" vertex="1">
+          <mxGeometry height="25" width="210" y="53" as="geometry" />
+        </mxCell>
+        <mxCell id="R_3" parent="T_Rating" style="text;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="      RatingValue" vertex="1">
+          <mxGeometry height="25" width="210" y="78" as="geometry" />
+        </mxCell>
+        <mxCell id="R_4" parent="T_Rating" style="text;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="      RatingDate" vertex="1">
+          <mxGeometry height="25" width="210" y="103" as="geometry" />
+        </mxCell>
+        <mxCell id="R_5" parent="T_Rating" style="text;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="      RatingType" vertex="1">
+          <mxGeometry height="25" width="210" y="128" as="geometry" />
+        </mxCell>
+        <mxCell id="T_Puzzle" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;" value="Puzzle" vertex="1">
+          <mxGeometry height="128" width="210" x="1020" y="930" as="geometry" />
+        </mxCell>
+        <mxCell id="P_1" parent="T_Puzzle" style="text;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontStyle=5;" value="PK  PuzzleID" vertex="1">
+          <mxGeometry height="25" width="210" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="P_2" parent="T_Puzzle" style="text;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="      Difficulty" vertex="1">
+          <mxGeometry height="25" width="210" y="53" as="geometry" />
+        </mxCell>
+        <mxCell id="P_3" parent="T_Puzzle" style="text;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="      Rating" vertex="1">
+          <mxGeometry height="25" width="210" y="78" as="geometry" />
+        </mxCell>
+        <mxCell id="P_4" parent="T_Puzzle" style="text;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="      CorrectSolution" vertex="1">
+          <mxGeometry height="25" width="210" y="103" as="geometry" />
+        </mxCell>
+        <mxCell id="T_PuzzleAttempt" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;" value="PuzzleAttempt" vertex="1">
+          <mxGeometry height="178" width="220" x="1240" y="730" as="geometry" />
+        </mxCell>
+        <mxCell id="PA_1" parent="T_PuzzleAttempt" style="text;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontStyle=5;" value="PK  AttemptID" vertex="1">
+          <mxGeometry height="25" width="220" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="PA_2" parent="T_PuzzleAttempt" style="text;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="FK  UserID" vertex="1">
+          <mxGeometry height="25" width="220" y="53" as="geometry" />
+        </mxCell>
+        <mxCell id="PA_3" parent="T_PuzzleAttempt" style="text;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="FK  PuzzleID" vertex="1">
+          <mxGeometry height="25" width="220" y="78" as="geometry" />
+        </mxCell>
+        <mxCell id="PA_4" parent="T_PuzzleAttempt" style="text;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="      AttemptDate" vertex="1">
+          <mxGeometry height="25" width="220" y="103" as="geometry" />
+        </mxCell>
+        <mxCell id="PA_5" parent="T_PuzzleAttempt" style="text;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="      IsCorrect" vertex="1">
+          <mxGeometry height="25" width="220" y="128" as="geometry" />
+        </mxCell>
+        <mxCell id="PA_6" parent="T_PuzzleAttempt" style="text;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="      TimeSpent" vertex="1">
+          <mxGeometry height="25" width="220" y="153" as="geometry" />
+        </mxCell>
+        <mxCell id="REL_Game_Move" edge="1" parent="1" source="T_Game" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=ERone;endArrow=ERmany;strokeWidth=1.5;labelBackgroundColor=#ffffff;fontSize=11;" target="T_Move" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="225" y="290" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="REL_User_White" edge="1" parent="1" source="T_User" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=ERone;endArrow=ERmany;strokeWidth=1.5;labelBackgroundColor=#ffffff;fontSize=11;" target="T_Game" value="Plays as White (WhiteUserID)">
+          <mxGeometry relative="1" x="0.2577" y="-15" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="920" y="315" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="REL_User_Black" edge="1" parent="1" source="T_User" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=ERone;endArrow=ERmany;strokeWidth=1.5;labelBackgroundColor=#ffffff;fontSize=11;" target="T_Game" value="Plays as Black (BlackUserID)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="790" y="610" />
+              <mxPoint x="790" y="340" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="REL_User_Sender" edge="1" parent="1" source="T_User" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=ERone;endArrow=ERmany;strokeWidth=1.5;labelBackgroundColor=#ffffff;fontSize=11;" target="T_Friendship" value="Sends (SenderUserID)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1030" y="135" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="REL_User_Receiver" edge="1" parent="1" source="T_User" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=ERone;endArrow=ERmany;strokeWidth=1.5;labelBackgroundColor=#ffffff;fontSize=11;" target="T_Friendship" value="Receives (ReceiverUserID)">
+          <mxGeometry relative="1" x="-0.1373" as="geometry">
+            <Array as="points">
+              <mxPoint x="1180" y="580" />
+              <mxPoint x="1180" y="160" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="REL_User_TourPart" edge="1" parent="1" source="T_User" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=ERone;endArrow=ERmany;strokeWidth=1.5;labelBackgroundColor=#ffffff;fontSize=11;" target="T_TournamentParticipant" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1210" y="609" />
+              <mxPoint x="1210" y="609" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="REL_Tour_TourPart" edge="1" parent="1" source="T_Tournament" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=ERone;endArrow=ERmany;strokeWidth=1.5;labelBackgroundColor=#ffffff;fontSize=11;" target="T_TournamentParticipant" value="">
+          <mxGeometry relative="1" x="0.0414" as="geometry" />
+        </mxCell>
+        <mxCell id="REL_User_Rating" edge="1" parent="1" source="T_User" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=ERone;endArrow=ERmany;strokeWidth=1.5;labelBackgroundColor=#ffffff;fontSize=11;" target="T_Rating" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="950" y="855" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="REL_User_Attempt" edge="1" parent="1" source="T_User" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=ERone;endArrow=ERmany;strokeWidth=1.5;labelBackgroundColor=#ffffff;fontSize=11;" target="T_PuzzleAttempt" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1100" y="800" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="REL_Puzzle_Attempt" edge="1" parent="1" source="T_Puzzle" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=ERone;endArrow=ERmany;strokeWidth=1.5;labelBackgroundColor=#ffffff;fontSize=11;" target="T_PuzzleAttempt" value="">
+          <mxGeometry relative="1" x="0.0565" as="geometry">
+            <Array as="points">
+              <mxPoint x="1350" y="990" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
