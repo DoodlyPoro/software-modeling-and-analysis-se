@@ -1,0 +1,7 @@
+puzzle_key,puzzle_id,difficulty,puzzle_rating,solution_moves_count
+1,1,Easy,1150,1
+2,2,Easy,1280,3
+3,3,Medium,1550,5
+4,4,Medium,1680,5
+5,5,Hard,1950,11
+6,6,Hard,2100,5

@@ -215,7 +215,7 @@ EXECUTE FUNCTION fn_trg_before_insert_move();
 SELECT fn_user_puzzle_accuracy(7);
 
 -- procedure call
-CALL sp_finish_game(23, '0-1', 1500, 1680);
+CALL sp_finish_game(3, '0-1', 1500, 1680);
 select * from games;
 select * from ratings;
 select * from tournament_participants
@@ -283,37 +283,37 @@ INSERT INTO games (white_user_id, black_user_id, start_date, time_control, statu
 (1, 3, '2025-06-11 17:00:00+03', 'Rapid', 'in_progress');
 
 INSERT INTO moves (game_id, move_number, move_notation, move_time) VALUES
-(21, 1, 'e4',  '2025-05-01 10:15:05+03'),
-(21, 2, 'e5',  '2025-05-01 10:15:12+03'),
-(21, 3, 'Nf3', '2025-05-01 10:15:20+03'),
-(21, 4, 'Nc6', '2025-05-01 10:15:29+03'),
-(21, 5, 'Bc4', '2025-05-01 10:15:40+03'),
-(21, 6, 'Bc5', '2025-05-01 10:15:52+03');
+(1, 1, 'e4',  '2025-05-01 10:15:05+03'),
+(1, 2, 'e5',  '2025-05-01 10:15:12+03'),
+(1, 3, 'Nf3', '2025-05-01 10:15:20+03'),
+(1, 4, 'Nc6', '2025-05-01 10:15:29+03'),
+(1, 5, 'Bc4', '2025-05-01 10:15:40+03'),
+(1, 6, 'Bc5', '2025-05-01 10:15:52+03');
 
 INSERT INTO moves (game_id, move_number, move_notation, move_time) VALUES
-(22, 1, 'e4',  '2025-05-01 11:30:04+03'),
-(22, 2, 'c5',  '2025-05-01 11:30:11+03'),
-(22, 3, 'Nf3', '2025-05-01 11:30:19+03'),
-(22, 4, 'd6',  '2025-05-01 11:30:28+03'),
-(22, 5, 'd4',  '2025-05-01 11:30:35+03'),
-(22, 6, 'cxd4','2025-05-01 11:30:44+03');
+(2, 1, 'e4',  '2025-05-01 11:30:04+03'),
+(2, 2, 'c5',  '2025-05-01 11:30:11+03'),
+(2, 3, 'Nf3', '2025-05-01 11:30:19+03'),
+(2, 4, 'd6',  '2025-05-01 11:30:28+03'),
+(2, 5, 'd4',  '2025-05-01 11:30:35+03'),
+(2, 6, 'cxd4','2025-05-01 11:30:44+03');
 
 INSERT INTO moves (game_id, move_number, move_notation, move_time) VALUES
-(23, 1, 'd4',  '2025-05-15 19:10:03+03'),
-(23, 2, 'd5',  '2025-05-15 19:10:07+03'),
-(23, 3, 'c4',  '2025-05-15 19:10:12+03'),
-(23, 4, 'e6',  '2025-05-15 19:10:18+03');
+(3, 1, 'd4',  '2025-05-15 19:10:03+03'),
+(3, 2, 'd5',  '2025-05-15 19:10:07+03'),
+(3, 3, 'c4',  '2025-05-15 19:10:12+03'),
+(3, 4, 'e6',  '2025-05-15 19:10:18+03');
 
 INSERT INTO moves (game_id, move_number, move_notation) VALUES
-(24, 1, 'e4'),
-(24, 2, 'c6'),
-(24, 3, 'd4'),
-(24, 4, 'd5');
+(4, 1, 'e4'),
+(4, 2, 'c6'),
+(4, 3, 'd4'),
+(4, 4, 'd5');
 
 INSERT INTO moves (game_id, move_number, move_notation) VALUES
-(25, 1, 'Nf3'),
-(25, 2, 'Nf6'),
-(25, 3, 'g3');
+(5, 1, 'Nf3'),
+(5, 2, 'Nf6'),
+(5, 3, 'g3');
 
 CALL sp_finish_game(1, '0-1', 1640, 1732, 1);
 CALL sp_finish_game(2, '1-0', 1818, 1482, 1);
@@ -353,3 +353,4 @@ INSERT INTO friendships (sender_user_id, receiver_user_id, request_date, status)
 (8, 2, '2025-04-15 20:00:00+03', 'accepted'),
 (6, 5, '2025-04-22 10:50:00+03', 'declined');
 
+select * from users

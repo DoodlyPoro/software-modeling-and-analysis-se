@@ -1,0 +1,173 @@
+<mxfile host="app.diagrams.net" agent="ChessHub-UML">
+  <diagram id="ChessHub-DWH-UML" name="Physical DWH Model (UML)">
+    <mxGraphModel dx="1571" dy="1021" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="dim_date" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;" value="&lt;&lt;Dimension&gt;&gt;&#xa;dwh.dim_date" vertex="1">
+          <mxGeometry height="220" width="240" x="60" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_date_pk" parent="dim_date" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontStyle=1;fontSize=11;" value="+ «PK» date_key : INT" vertex="1">
+          <mxGeometry height="24" width="240" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_date_sep" parent="dim_date" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#6c8ebf;" value="" vertex="1">
+          <mxGeometry height="8" width="240" y="64" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_date_cols" parent="dim_date" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" value="+ full_date : DATE&#xa;+ day_of_month : INT&#xa;+ month_num : INT&#xa;+ month_name : VARCHAR(20)&#xa;+ quarter_num : INT&#xa;+ year_num : INT&#xa;+ is_weekend : BOOLEAN" vertex="1">
+          <mxGeometry height="148" width="240" y="72" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_user" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;" value="&lt;&lt;Dimension&gt;&gt;&#xa;dwh.dim_user" vertex="1">
+          <mxGeometry height="170" width="250" x="680" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_user_pk" parent="dim_user" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontStyle=1;fontSize=11;" value="+ «PK» user_key : SERIAL" vertex="1">
+          <mxGeometry height="24" width="250" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_user_sep" parent="dim_user" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#6c8ebf;" value="" vertex="1">
+          <mxGeometry height="8" width="250" y="64" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_user_cols" parent="dim_user" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" value="+ «UQ» user_id : BIGINT&#xa;+ username : VARCHAR(50)&#xa;+ country : VARCHAR(50)&#xa;+ registration_date : DATE" vertex="1">
+          <mxGeometry height="98" width="250" y="72" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_tournament" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;" value="&lt;&lt;Dimension&gt;&gt;&#xa;dwh.dim_tournament" vertex="1">
+          <mxGeometry height="170" width="260" x="1310" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_tournament_pk" parent="dim_tournament" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontStyle=1;fontSize=11;" value="+ «PK» tournament_key : SERIAL" vertex="1">
+          <mxGeometry height="24" width="260" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_tournament_sep" parent="dim_tournament" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#6c8ebf;" value="" vertex="1">
+          <mxGeometry height="8" width="260" y="64" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_tournament_cols" parent="dim_tournament" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" value="+ «UQ» tournament_id : BIGINT&#xa;+ tournament_name : VARCHAR(120)&#xa;+ entry_requirements : VARCHAR(200)&#xa;+ duration_days : INT" vertex="1">
+          <mxGeometry height="98" width="260" y="72" as="geometry" />
+        </mxCell>
+        <mxCell id="fact_games" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;" value="&lt;&lt;Fact&gt;&gt;&#xa;dwh.fact_games" vertex="1">
+          <mxGeometry height="280" width="270" x="60" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="fact_games_pk" parent="fact_games" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontStyle=1;fontSize=11;" value="+ «PK» game_fact_id : SERIAL" vertex="1">
+          <mxGeometry height="24" width="270" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="fact_games_sep" parent="fact_games" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#d6b656;" value="" vertex="1">
+          <mxGeometry height="8" width="270" y="64" as="geometry" />
+        </mxCell>
+        <mxCell id="fact_games_cols" parent="fact_games" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" value="+ «UQ» game_id : BIGINT&#xa;+ «FK» date_key : INT&#xa;+ «FK» white_user_key : INT&#xa;+ «FK» black_user_key : INT&#xa;+ «FK» time_control_key : INT&#xa;+ «FK» outcome_key : INT&#xa;+ total_moves : INT&#xa;+ duration_seconds : INT&#xa;+ white_points : NUMERIC(2,1)&#xa;+ black_points : NUMERIC(2,1)" vertex="1">
+          <mxGeometry height="208" width="270" y="72" as="geometry" />
+        </mxCell>
+        <mxCell id="fact_puzzle_attempts" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;" value="&lt;&lt;Fact&gt;&gt;&#xa;dwh.fact_puzzle_attempts" vertex="1">
+          <mxGeometry height="210" width="260" x="680" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="fact_puzzle_pk" parent="fact_puzzle_attempts" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontStyle=1;fontSize=11;" value="+ «PK» attempt_fact_id : SERIAL" vertex="1">
+          <mxGeometry height="24" width="260" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="fact_puzzle_sep" parent="fact_puzzle_attempts" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#d6b656;" value="" vertex="1">
+          <mxGeometry height="8" width="260" y="64" as="geometry" />
+        </mxCell>
+        <mxCell id="fact_puzzle_cols" parent="fact_puzzle_attempts" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" value="+ «UQ» attempt_id : BIGINT&#xa;+ «FK» date_key : INT&#xa;+ «FK» user_key : INT&#xa;+ «FK» puzzle_key : INT&#xa;+ is_solved : INT&#xa;+ time_spent_seconds : INT" vertex="1">
+          <mxGeometry height="138" width="260" y="72" as="geometry" />
+        </mxCell>
+        <mxCell id="fact_tournament_results" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;" value="&lt;&lt;Fact&gt;&gt;&#xa;dwh.fact_tournament_results" vertex="1">
+          <mxGeometry height="210" width="260" x="1310" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="fact_tourn_pk" parent="fact_tournament_results" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontStyle=1;fontSize=11;" value="+ «PK» tournament_fact_id : SERIAL" vertex="1">
+          <mxGeometry height="24" width="260" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="fact_tourn_sep" parent="fact_tournament_results" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#d6b656;" value="" vertex="1">
+          <mxGeometry height="8" width="260" y="64" as="geometry" />
+        </mxCell>
+        <mxCell id="fact_tourn_cols" parent="fact_tournament_results" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" value="+ «FK» date_key : INT&#xa;+ «FK» tournament_key : INT&#xa;+ «FK» user_key : INT&#xa;+ score : NUMERIC(4,2)&#xa;+ final_position : INT&#xa;+ is_podium : INT" vertex="1">
+          <mxGeometry height="138" width="260" y="72" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_time_control" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;" value="&lt;&lt;Dimension&gt;&gt;&#xa;dwh.dim_time_control" vertex="1">
+          <mxGeometry height="135" width="250" x="60" y="820" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_tc_pk" parent="dim_time_control" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontStyle=1;fontSize=11;" value="+ «PK» time_control_key : SERIAL" vertex="1">
+          <mxGeometry height="24" width="250" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_tc_sep" parent="dim_time_control" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#6c8ebf;" value="" vertex="1">
+          <mxGeometry height="8" width="250" y="64" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_tc_cols" parent="dim_time_control" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" value="+ «UQ» time_control_name : VARCHAR(30)&#xa;+ pace_category : VARCHAR(30)" vertex="1">
+          <mxGeometry height="63" width="250" y="72" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_game_outcome" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;" value="&lt;&lt;Dimension&gt;&gt;&#xa;dwh.dim_game_outcome" vertex="1">
+          <mxGeometry height="150" width="240" x="380" y="820" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_oc_pk" parent="dim_game_outcome" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontStyle=1;fontSize=11;" value="+ «PK» outcome_key : SERIAL" vertex="1">
+          <mxGeometry height="24" width="240" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_oc_sep" parent="dim_game_outcome" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#6c8ebf;" value="" vertex="1">
+          <mxGeometry height="8" width="240" y="64" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_oc_cols" parent="dim_game_outcome" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" value="+ result_code : VARCHAR(15)&#xa;+ status : VARCHAR(30)&#xa;+ winner_color : VARCHAR(20)" vertex="1">
+          <mxGeometry height="78" width="240" y="72" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_puzzle" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;" value="&lt;&lt;Dimension&gt;&gt;&#xa;dwh.dim_puzzle" vertex="1">
+          <mxGeometry height="170" width="250" x="680" y="820" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_puzzle_pk" parent="dim_puzzle" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontStyle=1;fontSize=11;" value="+ «PK» puzzle_key : SERIAL" vertex="1">
+          <mxGeometry height="24" width="250" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_puzzle_sep" parent="dim_puzzle" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#6c8ebf;" value="" vertex="1">
+          <mxGeometry height="8" width="250" y="64" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_puzzle_cols" parent="dim_puzzle" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" value="+ «UQ» puzzle_id : BIGINT&#xa;+ difficulty : VARCHAR(20)&#xa;+ puzzle_rating : INT&#xa;+ solution_moves_count : INT" vertex="1">
+          <mxGeometry height="98" width="250" y="72" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_date_games" edge="1" parent="1" source="dim_date" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;strokeWidth=1.5;fontSize=10;" target="fact_games" value="1 : 0..*">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_date_puzzles" edge="1" parent="1" source="dim_date" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;strokeWidth=1.5;fontSize=10;" target="fact_puzzle_attempts" value="1 : 0..*">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="460" y="210" />
+              <mxPoint x="460" y="480" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_date_tourn" edge="1" parent="1" source="dim_date" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;strokeWidth=1.5;fontSize=10;" target="fact_tournament_results" value="1 : 0..*">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="180" y="25" />
+              <mxPoint x="1220" y="25" />
+              <mxPoint x="1220" y="460" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_user_games" edge="1" parent="1" source="dim_user" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;strokeWidth=1.5;fontSize=10;" target="fact_games" value="1 (White/Black) : 0..*">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="540" y="145" />
+              <mxPoint x="540" y="540" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_user_puzzles" edge="1" parent="1" source="dim_user" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;strokeWidth=1.5;fontSize=10;" target="fact_puzzle_attempts" value="1 : 0..*">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_user_tourn" edge="1" parent="1" source="dim_user" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;strokeWidth=1.5;fontSize=10;" target="fact_tournament_results" value="1 : 0..*">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1080" y="145" />
+              <mxPoint x="1080" y="520" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_tourn_fact" edge="1" parent="1" source="dim_tournament" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;strokeWidth=1.5;fontSize=10;" target="fact_tournament_results" value="1 : 0..*">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_tc_games" edge="1" parent="1" source="dim_time_control" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;strokeWidth=1.5;fontSize=10;" target="fact_games" value="1 : 0..*">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_oc_games" edge="1" parent="1" source="dim_game_outcome" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;strokeWidth=1.5;fontSize=10;" target="fact_games" value="1 : 0..*">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="500" y="620" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_puzzle_fact" edge="1" parent="1" source="dim_puzzle" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;strokeWidth=1.5;fontSize=10;" target="fact_puzzle_attempts" value="1 : 0..*">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
