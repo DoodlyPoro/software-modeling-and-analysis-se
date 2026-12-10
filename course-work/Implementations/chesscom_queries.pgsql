@@ -212,19 +212,20 @@ FOR EACH ROW
 EXECUTE FUNCTION fn_trg_before_insert_move();
 
 -- function call
-SELECT fn_user_puzzle_accuracy(7);
+SELECT fn_user_puzzle_accuracy(1);
+select * from puzzle_attempts;
 
 -- procedure call
-CALL sp_finish_game(3, '0-1', 1500, 1680);
+CALL sp_finish_game(1, '1-0', 1700, 1680, 1);
 select * from games;
 select * from ratings;
-select * from tournament_participants
+select * from tournament_participants;
 
 --trigger tests
 INSERT INTO moves (game_id, move_number, move_notation)
 VALUES (23, 0, 'Bg2');
 
-select * from moves
+select * from moves;
 
 SELECT move_id, game_id, move_number, move_notation, move_time
 FROM moves

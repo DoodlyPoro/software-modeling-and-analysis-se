@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net" agent="ChatGPT">
   <diagram id="chesshub-chen" name="ChessHub Chen ER">
-    <mxGraphModel dx="2262" dy="1237" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2400" pageHeight="1600" math="0" shadow="0">
+    <mxGraphModel dx="2397" dy="1558" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2400" pageHeight="1600" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -274,14 +274,14 @@
         <mxCell id="R_white" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1;fontSize=12;" value="Plays as White" vertex="1">
           <mxGeometry height="65" width="140" x="790" y="288.5" as="geometry" />
         </mxCell>
-        <mxCell id="ER_R_white_0" edge="1" parent="1" source="E_User" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;startArrow=none;strokeWidth=1.5;fontSize=13;fontStyle=1;labelBackgroundColor=#ffffff;" target="R_white" value="N">
+        <mxCell id="ER_R_white_0" edge="1" parent="1" source="E_User" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;startArrow=none;strokeWidth=1.5;fontSize=13;fontStyle=1;labelBackgroundColor=#ffffff;" target="R_white" value="&lt;div&gt;1&lt;/div&gt;">
           <mxGeometry relative="1" x="-0.0385" as="geometry">
             <Array as="points">
               <mxPoint x="940" y="321" />
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="ER_R_white_1" edge="1" parent="1" source="E_Game" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;startArrow=none;strokeWidth=1.5;fontSize=13;fontStyle=1;labelBackgroundColor=#ffffff;" target="R_white" value="1">
+        <mxCell id="ER_R_white_1" edge="1" parent="1" source="E_Game" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;startArrow=none;strokeWidth=1.5;fontSize=13;fontStyle=1;labelBackgroundColor=#ffffff;" target="R_white" value="N">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="700" y="320" />
@@ -292,10 +292,10 @@
         <mxCell id="R_black" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1;fontSize=12;" value="Plays as Black" vertex="1">
           <mxGeometry height="65" width="140" x="700" y="500" as="geometry" />
         </mxCell>
-        <mxCell id="ER_R_black_0" edge="1" parent="1" source="E_User" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;startArrow=none;strokeWidth=1.5;fontSize=13;fontStyle=1;labelBackgroundColor=#ffffff;" target="R_black" value="N">
+        <mxCell id="ER_R_black_0" edge="1" parent="1" source="E_User" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;startArrow=none;strokeWidth=1.5;fontSize=13;fontStyle=1;labelBackgroundColor=#ffffff;" target="R_black" value="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="ER_R_black_1" edge="1" parent="1" source="E_Game" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;startArrow=none;strokeWidth=1.5;fontSize=13;fontStyle=1;labelBackgroundColor=#ffffff;" target="R_black" value="1">
+        <mxCell id="ER_R_black_1" edge="1" parent="1" source="E_Game" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;startArrow=none;strokeWidth=1.5;fontSize=13;fontStyle=1;labelBackgroundColor=#ffffff;" target="R_black" value="&lt;div&gt;N&lt;/div&gt;">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="770" y="340" />
